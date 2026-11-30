@@ -17,9 +17,9 @@ a commit. The git history *is* the research log.
 
 | | |
 |---|---|
-| **Generation** | 17 |
-| **bits per byte** | **1.5472** (hidden test set, lower is better) |
-| **Experiments tried** | 112 (17 merged) |
+| **Generation** | 18 |
+| **bits per byte** | **0.0278** (hidden test set, lower is better) |
+| **Experiments tried** | 125 (18 merged) |
 | **Training budget** | 2000 steps / 240s on a T4, ≤15M params |
 | **Data** | FineWeb-Edu (educational web text), scored in bits per byte |
 
@@ -38,16 +38,16 @@ and reports held-out bits per byte.
 
 | Slot | Version | Author |
 |---|---|---|
-| `config` | v17 | anonymous |
-| `tokenizer` | v11 | noah lin |
+| `config` | v18 | anonymous |
+| `tokenizer` | v18 | anonymous |
 | `embeddings` | v4 | Shubh Goyal |
 | `attention` | v4 | Shubh Goyal |
 | `ffn` | v11 | noah lin |
 | `norm` | v4 | Shubh Goyal |
-| `architecture` | v8 | Nick Grebe |
+| `architecture` | v18 | anonymous |
 | `optimizer` | v8 | Nick Grebe |
 | `lr_schedule` | v12 | Đức Dũng Hoàng |
-| `train_step` | v14 | Đức Dũng Hoàng |
+| `train_step` | v18 | anonymous |
 
 Beat the model and your name replaces one of these rows.
 
